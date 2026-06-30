@@ -1,0 +1,9 @@
+application:
+  name: space-invaders
+  pods:
+    - name: app
+      image: "registry.nexlayer.io/user_01kq3k0j92r51j3wcf2bzawq2m/space-invaders:19f16689a4b"
+      path: /
+      servicePorts:
+        - 80
+      vars: {}
